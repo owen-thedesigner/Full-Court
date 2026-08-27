@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Court — Build Your 82-0 Team</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+<div class="noise"></div>
+<main>
+<nav><div class="logo"><span class="logo-ball">●</span> FULL COURT</div><div class="progress"><span>ROSTER</span><strong id="roster-count">0 / 5</strong></div></nav>
+<section id="game-screen">
+<div class="hero"><p class="eyebrow">BUILD YOUR DYNASTY</p><h1>SPIN.<br><span>DRAFT.</span><br>DOMINATE.</h1><p class="hero-description">Build your ultimate NBA starting five. Spin the wheel for a random all-time NBA team, then choose the best player for each position.</p></div>
+<section class="spin-section">
+<div class="wheel-card"><div class="wheel-label"><span class="dot"></span>NEXT PICK</div><div class="wheel" id="wheel"><div class="wheel-content"><span class="wheel-small" id="wheel-era">LOADING</span><strong id="wheel-team">...</strong></div></div><div class="pointer">▼</div><button id="spin-btn"><span>SPIN THE WHEEL</span><b>→</b></button></div>
+<div class="roster-panel"><div class="panel-header"><div><span class="panel-label">YOUR TEAM</span><h2>Starting Five</h2></div><div class="team-rating"><span>OVR</span><strong id="rating">0</strong></div></div><div class="roster-list" id="roster-list"></div></div>
+</section></section>
+<section class="player-screen hidden" id="player-screen"><div class="draft-header"><div><p class="eyebrow">YOUR SPIN</p><h2 id="result-heading">NBA TEAM</h2></div><span class="pick-number">PICK <strong id="pick-number">1</strong> /5</span></div><p class="choose-text">Choose <strong>one</strong> player for your team.</p><div class="player-grid" id="player-grid"></div><button class="back-btn" id="reroll-btn">← REROLL</button></section>
+<section class="finished hidden" id="finished-screen"><p class="eyebrow">THE ULTIMATE TEST</p><h2>82-GAME<br><span>CHALLENGE</span></h2><p class="record-description" id="challenge-subtitle">Your team has 82 games against the 1995–96 Chicago Bulls — the 72–10 Bulls.</p><div class="opponent-card"><span>OPPONENT</span><strong>1995–96 CHICAGO BULLS</strong><b>72–10</b></div><button id="simulate-season-btn">SIMULATE 82 GAMES →</button><div class="final-record-box"><span>YOUR FINAL RECORD</span><strong id="final-record">--–--</strong><p id="record-description">Your season hasn't started yet.</p></div><div class="final-rating"><span>TEAM RATING</span><strong id="final-rating">--</strong></div><div class="team-stats"><div class="stat-box"><span>OFFENSE</span><strong id="offense-rating">--</strong></div><div class="stat-box"><span>DEFENSE</span><strong id="defense-rating">--</strong></div><div class="stat-box"><span>CHEMISTRY</span><strong id="chemistry-rating">--</strong></div></div><div class="final-roster" id="final-roster"></div><div class="season-results" id="season-results"></div><button id="restart-btn">BUILD ANOTHER TEAM</button></section>
+<footer>BUILD THE GREATEST STARTING FIVE</footer>
+</main><script src="script.js"></script></body></html>
