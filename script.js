@@ -56,7 +56,7 @@ function simulateGame(gameNo,rng){
  const teamPower=team.overall*.62+team.offense*.14+team.defense*.14+team.chemistry*.10;
  const bullsPower=bulls.overall*.62+bulls.offense*.14+bulls.defense*.14+bulls.chemistry*.10;
  // Ratings create the advantage; the seeded game variance only represents normal game-to-game randomness.
- const chance=clamp(.50+(teamPower-bullsPower)*.028,.08,.92);
+ const chance=clamp(.50+(teamPower-bullsPower)*.036,.08,.97);
  const win=rng()<chance;
  let yourScore=Math.round(108+(team.offense-bulls.defense)*.55+(rng()-.5)*20);
  let bullsScore=Math.round(105+(bulls.offense-team.defense)*.55+(rng()-.5)*20);
